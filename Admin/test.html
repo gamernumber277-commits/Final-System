@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lost Campus - Admin</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <main class="admin-hub">
+        <header class="top-header">
+            <div class="player-info">
+                <div class="avatar">A</div>
+                <div class="player-meta">
+                    <strong>Admin</strong>
+                    <span id="statusText">Ready</span>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-pill"><span class="icon">$</span><span>0</span></div>
+                <div class="stat-pill"><span class="icon">*</span><span>0</span></div>
+                <div class="stat-pill"><span class="icon">#</span><span>0</span></div>
+            </div>
+
+            <div class="top-actions">
+                <button id="previewBtn" class="top-btn">Preview mode</button>
+                <button id="insightsBtn" class="top-btn">Insights</button>
+                <button id="exitBtn" class="top-btn top-btn-exit" type="button" aria-label="Exit Admin">X</button>
+            </div>
+        </header>
+
+        <section class="main-content">
+            <div class="center-area">
+                <div class="floating-island">
+                    <div class="island-body">
+                        <h1>ADMIN</h1>
+                        <p>Control panel and launcher</p>
+                    </div>
+                    <button id="createBtn" class="island-action" type="button">Create game</button>
+                </div>
+            </div>
+
+            <aside class="right-panel">
+                <h2>INSIGHTS</h2>
+                <p id="insightGames">Created game templates: 0</p>
+                <p id="insightLast">Last created: none</p>
+                <section id="insightsPanel" class="insights hidden" aria-live="polite">
+                    <p>Use Create game to generate a Java starter file.</p>
+                </section>
+            </aside>
+        </section>
+
+        <nav class="bottom-nav" aria-label="Admin navigation">
+            <button id="leaderboardBtn" class="nav-item" type="button">
+                <span class="nav-icon">&#9733;</span>
+                <span>Leaderboards</span>
+            </button>
+            <button id="announceBtn" class="nav-item" type="button">
+                <span class="nav-icon">&#9993;</span>
+                <span>Announcement</span>
+            </button>
+            <button id="createBtnAlt" class="nav-item" type="button">
+                <span class="nav-icon">&#43;</span>
+                <span>Create</span>
+            </button>
+        </nav>
+    </main>
+
+    <script src="test.js"></script>
+</body>
+</html>

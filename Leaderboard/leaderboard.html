@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="bubble-layer" aria-hidden="true">
+            <span class="bubble bubble-1"></span>
+            <span class="bubble bubble-2"></span>
+            <span class="bubble bubble-3"></span>
+            <span class="bubble bubble-4"></span>
+            <span class="bubble bubble-5"></span>
+            <span class="bubble bubble-6"></span>
+            <span class="bubble bubble-7"></span>
+            <span class="bubble bubble-8"></span>
+            <span class="bubble bubble-9"></span>
+            <span class="bubble bubble-10"></span>
+        </div>
+
+        <div class="top-bar">
+            <div class="game-top-nav">
+                <button class="game-top-nav-btn" type="button" data-game="maze">Maze</button>
+                <button class="game-top-nav-btn" type="button" data-game="platform">Platform</button>
+            </div>
+            <button id="exitBtn" class="exit-btn" type="button">x</button>
+        </div>
+
+        <div class="header-row">
+            <div class="search-box">
+                <label>SEARCH BY NAME ONLY</label>
+                <input type="text" id="searchInput" placeholder="Enter name...">
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table id="leaderboardTable">
+                <thead>
+                    <tr>
+                        <th>RANK</th>
+                        <th>NAME</th>
+                        <th>ID</th>
+                        <th id="timeHeader">TIME</th>
+                        <th id="actionHeader" class="hidden">ACTION</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="myScript.js"></script>
+</body>
+</html>
